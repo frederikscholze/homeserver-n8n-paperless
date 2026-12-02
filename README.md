@@ -13,6 +13,24 @@ Das Projekt dokumentiert, wie ich den Server eingerichtet, abgesichert und gesic
 
 Alle Anfragen laufen über einen einzigen Eingang, den Nginx Proxy Manager. Er nimmt verschlüsselte Verbindungen an, verwaltet die Zertifikate und leitet jede Anfrage an die passende Anwendung weiter. Die Anwendungen, die Datenbank und die Warteschlange sind von außen nicht direkt erreichbar.
 
+## Screenshots
+
+**Alle fünf Container laufen.** Paperless meldet den Status `healthy`.
+
+![Containerübersicht](docs/screenshots/01-docker-compose-ps.png)
+
+**n8n ist über eine verschlüsselte Verbindung erreichbar.**
+
+![Anmeldeseite von n8n](docs/screenshots/02-n8n-anmeldung.png)
+
+**Paperless-ngx hat ein Testdokument eingelesen.** Im Tab "Inhalt" steht der Text, den die Texterkennung gelesen hat. Das Dokument ist dadurch durchsuchbar.
+
+![Paperless-Dokument mit erkanntem Text](docs/screenshots/03-paperless-dokument.png)
+
+**Zertifikate von Let's Encrypt** werden vom Nginx Proxy Manager ausgestellt und automatisch erneuert.
+
+![Zertifikatsübersicht](docs/screenshots/04-zertifikate.png)
+
 ## Verwendete Technik
 
 | Bereich | Technik |
