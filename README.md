@@ -25,7 +25,7 @@ Alle Anfragen laufen über einen einzigen Eingang, den Nginx Proxy Manager. Er n
 
 **Paperless-ngx hat ein Testdokument eingelesen.** Im Tab "Inhalt" steht der Text, den die Texterkennung gelesen hat. Das Dokument ist dadurch durchsuchbar.
 
-![Paperless-Dokument mit erkanntem Text](docs/screenshots/03-paperless-dokument.png)
+![Paperless-Dokument mit erkanntem Text](docs/screenshots/03-paperless-dokument.PNG)
 
 **Zertifikate von Let's Encrypt** werden vom Nginx Proxy Manager ausgestellt und automatisch erneuert.
 
